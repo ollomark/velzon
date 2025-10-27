@@ -1,15 +1,15 @@
 # Velzon - Multi-Framework Admin Dashboard Template
 
-**Professional admin dashboard template supporting 7 different frameworks**
+**Professional admin dashboard template supporting 12 different frameworks**
 
 ![License](https://img.shields.io/badge/license-MIT-blue.svg)
-![Frameworks](https://img.shields.io/badge/frameworks-7-green.svg)
+![Frameworks](https://img.shields.io/badge/frameworks-12-green.svg)
 
 ---
 
 ## 📋 Overview
 
-Velzon is a comprehensive admin dashboard template available in multiple framework implementations. This repository contains carefully selected framework versions optimized for modern web development.
+Velzon is a comprehensive admin dashboard template available in multiple framework implementations. This repository contains 12 carefully selected framework versions optimized for modern web development, covering frontend, backend, and full-stack solutions.
 
 ## 🎯 Available Frameworks
 
@@ -22,6 +22,11 @@ Velzon is a comprehensive admin dashboard template available in multiple framewo
 | **CakePHP** | PHP framework with MVC architecture | 1.6 GB | ✅ Ready |
 | **Codeigniter** | Lightweight PHP framework | 1.7 GB | ✅ Ready |
 | **PHP** | Pure PHP implementation | 2.6 MB | ✅ Ready |
+| **Django** | Python web framework | 2.5 MB | ✅ Ready |
+| **Node** | Node.js/Express backend | 2.3 MB | ✅ Ready |
+| **Laravel** | PHP framework for web artisans | 2.4 MB | ✅ Ready |
+| **Laravel+Vue** | Laravel with Vue.js frontend | 124 KB | ✅ Ready |
+| **Next-TS** | Next.js with TypeScript | 48 KB | ✅ Ready |
 
 **Total Size:** ~5.6 GB
 
@@ -47,6 +52,11 @@ cd React-TS    # For React + TypeScript
 cd CakePHP     # For CakePHP
 cd Codeigniter # For Codeigniter
 cd PHP         # For Pure PHP
+cd Django      # For Django
+cd Node        # For Node.js
+cd Laravel     # For Laravel
+cd Laravel+Vue # For Laravel + Vue
+cd Next-TS     # For Next.js + TypeScript
 ```
 
 ---
@@ -117,6 +127,59 @@ cd PHP
 # Or use PHP built-in server
 php -S localhost:8000
 # Open http://localhost:8000
+```
+
+### Django
+
+```bash
+cd Django
+pip install -r requirements.txt
+python manage.py migrate
+python manage.py runserver
+# Open http://localhost:8000
+```
+
+### Node.js
+
+```bash
+cd Node
+npm install
+npm start
+# Open http://localhost:3000
+```
+
+### Laravel
+
+```bash
+cd Laravel
+composer install
+cp .env.example .env
+php artisan key:generate
+php artisan migrate
+php artisan serve
+# Open http://localhost:8000
+```
+
+### Laravel+Vue
+
+```bash
+cd Laravel+Vue
+composer install
+npm install
+cp .env.example .env
+php artisan key:generate
+npm run dev
+php artisan serve
+# Open http://localhost:8000
+```
+
+### Next-TS
+
+```bash
+cd Next-TS
+npm install
+npm run dev
+# Open http://localhost:3000
 ```
 
 ---
